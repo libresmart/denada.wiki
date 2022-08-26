@@ -16,7 +16,7 @@ A: AlphaSmart created a successor to the Neo dubbed "Dana". "De Nada" literally 
 
 Q: If LibreSmart doesn't have any faith that this project is going to achieve anything, why bother?
 
-A: There are a lot (at least 3...) hobbyists trying to achieve the objective of building an open source AlphaSmart alternative. If they work in the same space, they will waste less effort. Also when the AlphaSmart enthusiast community says, "someone should build a cheap alternative to that ridiculously expensive Freewrite piece of junk," they'll understand it's not a trivial endeavor. I've been working on it for years. Maybe I'm just and idiot who can't write an if statement in pseudocode. Or maybe it's actually hard two write an embedded text editor that can act like a keyboard, has selection/copy/cut/paste/multi-document functionality, and 720 hour continuous battery life. Either way, this should answer that question.
+A: There are a lot (at least 3...) hobbyists trying to achieve the objective of building an open source AlphaSmart alternative. If they work in the same space, they will waste less effort. Also when the AlphaSmart enthusiast community says, "someone should build a cheap alternative to that ridiculously expensive Freewrite piece of junk," they'll understand it's not a trivial endeavor. I've been working on it for years. Maybe I'm just an idiot who can't write an if statement in pseudocode. Or maybe it's actually hard two write an embedded text editor that can act like a keyboard, has selection/copy/cut/paste/multi-document functionality, and 720 hour continuous battery life. Either way, this should answer that question.
 
 Q: How do I know you aren't just going to profit off of my hard work?
 
