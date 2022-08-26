@@ -1,5 +1,3 @@
-# Minimum Viable Product Requirements
-
 **Battery Life**
 - 1 month continuous usage
 - 1 year standby/off
