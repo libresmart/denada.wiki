@@ -12,7 +12,7 @@ A: "Libre" - Free Open; "Smart", keeps the name similar enough to the original s
 
 Q: Why "DeNada"?
 
-A: AlphaSmart created a successor to the Neo dubbed "Dana". "De Nada" literally means "Of Nothing" (it's the spanish equivalent to "You're Welcome" but that's not relevant here). "DeNada" I similar enough to "Dana" that it should be obvious enough to show what we are trying to accomplish, but different enough to avoid confusing projects (or violating trademarks). It also conveys the lack of expectation of the founder of LibreSmart, that anything will be accomplished by attempting this project.
+A: AlphaSmart created a successor to the Neo dubbed "Dana". "De Nada" literally means "Of Nothing" (it's the spanish equivalent to "You're Welcome" but that's not relevant here). "DeNada" is similar enough to "Dana" that it should be obvious enough to show what we are trying to accomplish, but different enough to avoid confusing projects (or violating trademarks). It also conveys the lack of expectation of the founder of LibreSmart, that anything will be accomplished by attempting this project.
 
 Q: If LibreSmart doesn't have any faith that this project is going to achieve anything, why bother?
 
