@@ -46,6 +46,10 @@ A: Because it's not easy.
 
 A: "Be the change you want to see in the world."
 
+### Q: You're wasting a lot of effort, this is trivial with a Raspberry Pi. Why don't you use that?
+
+A: That's never going to achieve the battery life of the Neo, but if you want a Dana replacement, that's the plan for the sister project "Not A DeNada". https://github.com/libresmart/notadenada/wiki
+
 ### Q: You seem angry/frustrated, are you okay?
 
 A: I think so, but if I wasn't, how would I know?
